@@ -1,0 +1,30 @@
+body{
+    text-align: center;
+    
+}
+.box {
+    height: 130px;
+    width: 130px;
+    border-radius: 15%;
+    border: 4px solid black;
+    margin: 0.5rem;
+}
+.container {
+    display: flex;
+    justify-content: center;
+}
+.one {
+    background-color: rgb(152, 152, 35);
+}
+.two {
+    background-color: rgb(220, 53, 109);
+}
+.three {
+    background-color: rgb(60, 149, 178);
+}
+.four {
+    background-color: rgb(71, 203, 71);
+}
+.flash {
+    background-color: white;
+}
